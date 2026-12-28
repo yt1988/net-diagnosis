@@ -201,6 +201,9 @@ body[data-shared] #loadBtn, body[data-shared] #udpxBtn, body[data-shared] .udpx-
   .help-nav { display: none; }
   .help-b .help-pick { display: flex; }
 }
+/* share.css v12: on a phone the shared-result banner turns column, so .ms-recv-t's flex-basis: 220px becomes 220px of
+   height and pushes the verdict below the first screen. The shared component is copied verbatim, so undo it here. */
+@media (max-width: 520px) { .ms-recv .ms-recv-t { flex: 0 0 auto; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .v-two:has(> .evc[hidden]) { grid-template-columns: minmax(0, 1fr); }
 .v-exit .asn { color: inherit; text-decoration: underline dashed; text-underline-offset: 3px; }
